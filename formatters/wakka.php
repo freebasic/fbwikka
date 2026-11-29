@@ -109,7 +109,6 @@ if (!function_exists("wakka2callback")) # DotMG [many lines] : Unclosed tags fix
 		static $trigger_floatl = 0;
 		static $trigger_floatr = 0;
 		static $trigger_keys = 0;
-		static $trigger_strike = 0;
 		static $trigger_center = 0;
 		static $trigger_l = array(-1, 0, 0, 0, 0, 0);
 		static $output = '';
